@@ -1,0 +1,6 @@
+deltaHmix
+Tm
+VEC
+deltar
+gamma
+chi_pauling

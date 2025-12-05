@@ -1,0 +1,10 @@
+deltaHmix
+deltaSmix
+Tm
+VEC
+omega
+deltar
+gamma
+chi_pauling
+Bulk_modulus
+Shear_modulus

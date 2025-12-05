@@ -1,0 +1,8 @@
+deltaHmix
+deltaSmix
+VEC
+omega
+deltar
+gamma
+Bulk_modulus
+Shear_modulus
